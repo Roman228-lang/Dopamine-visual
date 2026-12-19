@@ -1,5 +1,6 @@
 <div align="center">
   <img src="https://githubusercontent.com" width="120" height="120" alt="Dopamine Logo" style="border-radius: 24px;" />
+" width="120" height="120" alt="Dopamine Logo" style="border-radius: 24px;" />
   <h1>Dopamine (iOS 17.0 – 27.2.1)</h1>
   <p><strong>Rootless Jailbreak Visual Interface & Interactive Environment for arm64e Devices</strong></p>
 
