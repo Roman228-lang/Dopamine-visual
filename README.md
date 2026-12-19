@@ -2,6 +2,7 @@
   <img src="./IMG_1076.webp" width="120" height="120" alt="Dopamine Logo" />
   <h1>Dopamine (iOS 17.0 – 27.2.1)</h1>
   <p><strong>Rootless Jailbreak Visual Interface & Interactive Environment for arm64e Devices</strong></p>
+  <p><strong>Visualization: yro1ec</strong></p>
   <p>
     <code>iOS 17.0 – 27.2.1</code> •
     <code>arm64e (Apple A15)</code> •
@@ -69,5 +70,5 @@ Dopamine-visual/
 ---
 
 <div align="center">
-  <sub>Inspired by <strong>opa334</strong> • Built with SwiftUI & GitHub Actions</sub>
+  <sub>Inspired by <strong>opa334</strong> • Visualization: <strong>yro1ec</strong> • Built with SwiftUI & GitHub Actions</sub>
 </div>
