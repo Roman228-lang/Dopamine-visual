@@ -1,14 +1,12 @@
 <div align="center">
-  <img src="https://githubusercontent.com" width="120" height="120" alt="Dopamine Logo" style="border-radius: 24px;" />
-" width="120" height="120" alt="Dopamine Logo" style="border-radius: 24px;" />
+  <img src="./IMG_1076.webp" width="120" height="120" alt="Dopamine Logo" />
   <h1>Dopamine (iOS 17.0 – 27.2.1)</h1>
   <p><strong>Rootless Jailbreak Visual Interface & Interactive Environment for arm64e Devices</strong></p>
-
   <p>
-    <img src="https://shields.io" alt="Supported iOS" />
-    <img src="https://shields.io" alt="Architecture" />
-    <img src="https://shields.io" alt="SwiftUI" />
-    <img src="https://shields.io" alt="Package Managers" />
+    <code>iOS 17.0 – 27.2.1</code> •
+    <code>arm64e (Apple A15)</code> •
+    <code>SwiftUI</code> •
+    <code>Sileo & Zebra</code>
   </p>
 </div>
 
@@ -35,8 +33,6 @@ This repository houses a lightweight, native **SwiftUI** implementation that fai
 
 ## Architecture & Project Structure
 
-The project follows a clean, modular structure designed for rapid automated builds:
-
 ```text
 Dopamine-visual/
 ├── .github/
@@ -45,6 +41,7 @@ Dopamine-visual/
 ├── Sources/
 │   ├── DopamineApp.swift      # Main SwiftUI application entry point (Dark Mode enforced)
 │   └── ContentView.swift      # Core UI, settings modal, package picker & log engine
+├── IMG_1076.webp              # Application logo asset
 ├── project.yml                # XcodeGen specification for automatic project generation
 └── README.md                  # Project documentation
 ```
@@ -54,10 +51,9 @@ Dopamine-visual/
 ## How to Build & Install
 
 ### 1. Automated Build via GitHub Actions
-1. Fork or clone this repository to your GitHub account.
-2. Navigate to the **Actions** tab at the top of the repository.
-3. Select the **Build Unsigned IPA** workflow and click **Run workflow** (or push any commit to the `main` branch).
-4. Once the build completes with a green checkmark, scroll down to the **Artifacts** section and download **`Dopamine_27.2.1`**.
+1. Navigate to the **Actions** tab at the top of the repository.
+2. Select the **Build Unsigned IPA** workflow and wait for the latest commit build to finish.
+3. Once the build completes with a green checkmark, scroll down to the **Artifacts** section and download **`Dopamine_27.2.1`**.
 
 ### 2. Sideloading onto iOS
 1. Extract the downloaded `.zip` archive using the built-in **Files** app on your iPhone to reveal `Dopamine_27.2.1.ipa`.
